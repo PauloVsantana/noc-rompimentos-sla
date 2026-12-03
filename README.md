@@ -1,5 +1,7 @@
 # NOC · Rompimentos e SLA
 
+![Capa do projeto](docs/capa.png)
+
 Painel em **Next.js** que o NOC/N2 de um provedor de internet usa para acompanhar rompimentos de fibra e cumprimento de SLA das ordens de serviço (O.S.) do **IXC Provedor**.
 
 > Roda sozinho em **modo demonstração**: sem banco configurado, todas as telas usam O.S. e incidentes fictícios.
